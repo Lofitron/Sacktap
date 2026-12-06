@@ -1,0 +1,11 @@
+*.gba
+*.sav
+build/
+generated/*.c
+generated/*.h
+__pycache__/
+seeds/*.bin
+*.bin
+recomp_misses.txt
+thps4.cfg
+*.ss[1-5]

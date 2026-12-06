@@ -1,0 +1,119 @@
+# Tony Hawk's Pro Skater 4 (GBA, USA/Europe, AT6E) cheats.
+# Source: Almar's Guides CodeBreaker lists
+#   https://almarsguides.com/retro/walkthroughs/GBA/games/TonyHawksProSkater4/CodeBreaker
+# These are the same cheats as the site's GameShark list, in raw CodeBreaker form.
+#
+# Format: a [Name] line, then code lines. Supported:
+#   CodeBreaker  "XXXXXXXX YYYY"   (types 2,3,4,5,6,7,8,A,B,C,D,E; 0/1 master codes are ignored)
+#   Raw writes   "XXXXXXXX:YY" / ":YYYY" / ":YYYYYYYY"  (8/16/32-bit)
+# Lines starting with # are comments. Cheats are re-applied every frame while enabled.
+
+[Faster Score Earned]
+8202FEFC FFFF
+
+[Max Score On Each Trick]
+8202FEFC E0FF
+8202FEFE 05F5
+
+[Have All Movies]
+82005582 FFFF
+
+[Have All Decks]
+82005594 FFFF
+82005596 FFFF
+
+[Have All Gaps]
+42005536 FFFF
+00000018 0002
+
+[Secret Players Unlocked]
+42005446 FFFF
+00000004 0050
+
+[Max All Stats (Skater In Play)]
+42030490 00C8
+00000009 0004
+
+[Max Air Stat]
+32030490 00C8
+
+[Max Hangtime Stat]
+32030494 00C8
+
+[Max Ollie Stat]
+32030498 00C8
+
+[Max Speed Stat]
+3203049C 00C8
+
+[Max Spin Stat]
+320304A0 00C8
+
+[Max Switch Stat]
+320304A4 00C8
+
+[Max Rail Balance Stat]
+320304A8 00C8
+
+[Max Lip Balance Stat]
+320304AC 00C8
+
+[Max Manual Balance Stat]
+320304B0 00C8
+
+[Unlimited Stat Points: Tony Hawk]
+32004F54 0063
+
+[Unlimited Stat Points: Bob Burnquist]
+32004FA4 0063
+
+[Unlimited Stat Points: Steve Caballero]
+32004FF4 0063
+
+[Unlimited Stat Points: Kareem Campbell]
+32005044 0063
+
+[Unlimited Stat Points: Rune Glifberg]
+32005094 0063
+
+[Unlimited Stat Points: Eric Koston]
+320050E4 0063
+
+[Unlimited Stat Points: Bucky Lasek]
+32005134 0063
+
+[Unlimited Stat Points: Bam Margera]
+32005184 0063
+
+[Unlimited Stat Points: Rodney Mullen]
+320051D4 0063
+
+[Unlimited Stat Points: Chad Muska]
+32005224 0063
+
+[Unlimited Stat Points: Andrew Reynolds]
+32005274 0063
+
+[Unlimited Stat Points: Geoff Rowley]
+320052C4 0063
+
+[Unlimited Stat Points: Elissa Steamer]
+32005314 0063
+
+[Unlimited Stat Points: Jamie Thomas]
+32005364 0063
+
+[Unlimited Stat Points: Mindy]
+320053B4 0063
+
+[Unlimited Stat Points: FryCook]
+32005404 0063
+
+[Unlimited Stat Points: Momo]
+32005454 0063
+
+[Unlimited Stat Points: Roger]
+320054A4 0063
+
+[Unlimited Stat Points: Created Skater]
+320054F4 0063
