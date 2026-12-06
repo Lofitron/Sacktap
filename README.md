@@ -34,6 +34,27 @@ tools/regen.sh "../Tony Hawk's Pro Skater 4 (USA, Europe).gba"
 ./build/thps4 "../Tony Hawk's Pro Skater 4 (USA, Europe).gba"
 ```
 
+### Prebuilt download (runtime only)
+
+Releases include a Linux x86-64 package built with `-DTHPS4_RUNTIME_ONLY=ON`. It contains no
+game code: the whole game runs on the built-in interpreter, which is still well above full
+speed on a modern PC. Unpack it and start it with your own ROM:
+
+```bash
+./play.sh "/path/to/Tony Hawk's Pro Skater 4 (USA, Europe).gba"
+```
+
+Or put the `.gba` file in the unpacked folder and run `./play.sh` with no arguments. It needs
+SDL2 (`sudo apt install libsdl2-2.0-0` on Debian/Ubuntu). For the faster, recompiled
+version, build from source as described above.
+
+To build the runtime-only version yourself:
+
+```bash
+cmake -S . -B build-runtime -G Ninja -DTHPS4_RUNTIME_ONLY=ON
+cmake --build build-runtime
+```
+
 ### Controls
 
 | GBA | Keyboard | Controller |

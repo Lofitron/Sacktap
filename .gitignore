@@ -9,3 +9,4 @@ seeds/*.bin
 recomp_misses.txt
 thps4.cfg
 *.ss[1-5]
+build-*/
